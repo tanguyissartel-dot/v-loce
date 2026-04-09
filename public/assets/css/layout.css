@@ -1,0 +1,46 @@
+.container-wide{
+    width: 100%;
+}
+
+.container-small{
+    width: 95%;
+    margin: auto;
+}
+
+body{
+    max-width: 1280px;
+    margin: auto;
+    border: solid black;
+}
+a.shop-now {
+    padding: 0.5rem 2rem;
+    background-color: black;
+    color: #CD9D64;
+    border-radius: 100%;
+    font-family: 'Jaro';
+    text-transform: uppercase;
+    font-size: 1.4rem;
+    display: inline-block;
+    
+}
+
+a.primary-btn {
+    border: solid black 1px;
+    background-color: white;
+    padding: 0.5rem 2rem;
+    display: inline-block;
+    color: black;
+    border-radius: 100%;
+    text-transform: uppercase;
+    font-family: 'Jaro';
+}
+
+.breaker-bot{
+    text-align: center;
+}
+
+.card {
+    width: 49%;
+    position: relative;
+    
+}

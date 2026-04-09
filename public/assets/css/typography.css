@@ -1,0 +1,102 @@
+.header-text{
+    text-transform: uppercase;
+    font-size: 2rem;
+    font-family:"jaro",sans-serif;
+}
+
+.nav-header{
+    font-family: "staatliches",sans-serif;
+    font-size: 1.5rem;
+    text-transform: uppercase;
+}
+
+.nav-header a{
+    color: rgb(0, 0, 0);
+}
+/**main**/
+.primary-title{
+    font-family: "staatliches",sans-serif;
+    font-size: 2.7rem;
+    line-height: 2.4rem;
+    font-weight: 400;
+}
+
+.about-text{
+    font-size: 3.5rem;
+    font-family: "staatliches",sans-serif;
+}
+
+.breaker-title {
+    text-transform: uppercase;
+    font-family: 'Staatliches', sans-serif;
+    font-size: 8rem;
+    line-height: 6.5rem;
+    padding: 0;
+}
+
+.breaker-top {
+    text-transform: uppercase;
+    font-family: 'staatliches',sans-serif;
+}
+.breaker-bot p{
+    text-transform: uppercase;
+    font-family: 'Staatliches', sans-serif;
+    font-size: 1rem;
+}
+
+.title-card {
+    position: absolute;
+    top: 0;
+    color: white;
+    text-transform: uppercase;
+    font-family: 'Staatliches';
+    font-weight: 400;
+    padding: 2rem;
+}
+
+a.card-btn {
+    color: black;
+}
+
+.card-text{
+    text-transform: uppercase;
+    font-family: 'Staatliches';
+    font-size: 1.3rem;
+}
+
+a.flavor-btn {
+    color: #000000;
+}
+
+.flavors-list{
+    font-size: 8rem;
+    color: #613B0F;
+    text-transform: uppercase;
+    font-family: 'Staatliches';
+    line-height: 0.8;
+}
+
+.stocklist-contents {
+    font-family: 'Staatliches';
+    text-transform: uppercase;
+}
+
+
+
+.nav-footer a{
+    font-size: 1.5rem;
+    font-family: 'jaro',sans-serif;
+    color: rgb(0, 0, 0);
+    
+}
+
+.footer-contact a{
+    color: rgb(0, 0, 0);
+    font-family:'jaro',sans-serif;
+    font-size: 1.5rem;
+}
+
+.footer-copyright {
+    font-family: 'geist', sans-serif;
+    font-weight: bold;
+}
